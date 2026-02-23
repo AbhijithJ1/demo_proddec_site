@@ -79,7 +79,6 @@ You can deploy this site using GitHub Pages:
 4. Save and visit the provided URL (e.g., `https://abhijithj1.github.io/demo_proddec_site/`).
 
 ---
----
 
 ## 🔗 Backend Integration Points
 
@@ -93,3 +92,4 @@ You can deploy this site using GitHub Pages:
 
 *Submitted for PRODDEC ExeCom Selection — R&D Software Lead*  
 *College of Engineering Chengannur*
+
