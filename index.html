@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRODDEC — Product Design & Development Centre, CEC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div id="c-dot"></div>
+  <div id="c-ring"></div>
+
+  <!-- ══════════════════════════════
+       NAVBAR
+  ══════════════════════════════ -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">
+      <div class="logo-sq">PD</div>
+      <div>
+        <div class="logo-name">PRODDEC</div>
+        <div class="logo-sub">CEC · Est. 1995</div>
+      </div>
+    </a>
+
+    <ul class="nav-ul">
+      <li><a href="#home"    class="nav-a on">Home</a></li>
+      <li><a href="#about"   class="nav-a">About</a></li>
+      <li><a href="#forum"   class="nav-a">Forum</a></li>
+      <li><a href="#events"  class="nav-a">Events</a></li>
+      <li><a href="#members" class="nav-a">Members</a></li>
+    </ul>
+
+    <div class="nav-r">
+      <a href="#forum" class="btn btn-p hide-m">Join Community</a>
+      <button class="hbg" id="hbg" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile fullscreen menu -->
+  <div class="mob-menu" id="mob">
+    <a href="#home"    class="mob-a">Home</a>
+    <a href="#about"   class="mob-a">About</a>
+    <a href="#forum"   class="mob-a">Forum</a>
+    <a href="#events"  class="mob-a">Events</a>
+    <a href="#members" class="mob-a">Members</a>
+    <div class="mob-cta">
+      <a href="#forum" class="btn btn-p btn-lg">Join Community</a>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       HERO
+  ══════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-eye rev">Product Design & Development Centre · College of Engineering Chengannur</div>
+
+    <h1 class="hero-h1 rev d1">
+      <div>BUILD.</div>
+      <div class="h1-or swap" id="swap">
+        <span class="sw on">DESIGN.</span>
+        <span class="sw">INNOVATE.</span>
+        <span class="sw">ENGINEER.</span>
+        <span class="sw">CREATE.</span>
+      </div>
+      <div class="h1-out">DEVELOP.</div>
+    </h1>
+
+    <div class="hero-ft rev d2">
+      <p class="hero-desc">
+        PRODDEC is the common platform for Electronics and Computer Science students at CEC —
+        integrating technical ideas from both fields and developing products of an engineering
+        outlook since 1995.
+      </p>
+      <div class="hero-cta">
+        <a href="#forum" class="btn btn-p btn-lg">Explore Forum</a>
+        <a href="#about" class="btn btn-o btn-lg">Our Story</a>
+      </div>
+      <div class="hero-since">
+        <div>Est. 1995</div>
+        <div class="hs-accent">250+ Members</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scrolling marquee strip -->
+  <div class="marquee">
+    <div class="mq-inner">
+      <span class="mq-item">PRODDEC <span class="mq-x">×</span></span>
+      <span class="mq-item">Product Design <span class="mq-x">×</span></span>
+      <span class="mq-item">Development <span class="mq-x">×</span></span>
+      <span class="mq-item">CEC Chengannur <span class="mq-x">×</span></span>
+      <span class="mq-item">Since 1995 <span class="mq-x">×</span></span>
+      <span class="mq-item">Electronics <span class="mq-x">×</span></span>
+      <span class="mq-item">Computer Science <span class="mq-x">×</span></span>
+      <span class="mq-item">Hackathons <span class="mq-x">×</span></span>
+      <span class="mq-item">Open Source <span class="mq-x">×</span></span>
+      <span class="mq-item">Innovation <span class="mq-x">×</span></span>
+      <!-- Duplicate for seamless loop -->
+      <span class="mq-item">PRODDEC <span class="mq-x">×</span></span>
+      <span class="mq-item">Product Design <span class="mq-x">×</span></span>
+      <span class="mq-item">Development <span class="mq-x">×</span></span>
+      <span class="mq-item">CEC Chengannur <span class="mq-x">×</span></span>
+      <span class="mq-item">Since 1995 <span class="mq-x">×</span></span>
+      <span class="mq-item">Electronics <span class="mq-x">×</span></span>
+      <span class="mq-item">Computer Science <span class="mq-x">×</span></span>
+      <span class="mq-item">Hackathons <span class="mq-x">×</span></span>
+      <span class="mq-item">Open Source <span class="mq-x">×</span></span>
+      <span class="mq-item">Innovation <span class="mq-x">×</span></span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       STATS BAR
+  ══════════════════════════════ -->
+  <div class="stats">
+    <div class="st-block rev">
+      <span class="st-n"><span class="sv" data-t="29">0</span></span>
+      <span class="st-l">Years Active</span>
+    </div>
+    <div class="st-block rev d1">
+      <span class="st-n"><span class="sv" data-t="250">0</span><span class="st-u">+</span></span>
+      <span class="st-l">Members</span>
+    </div>
+    <div class="st-block rev d2">
+      <span class="st-n"><span class="sv" data-t="15">0</span></span>
+      <span class="st-l">Live Projects</span>
+    </div>
+    <div class="st-block rev d3">
+      <span class="st-n"><span class="sv" data-t="40">0</span><span class="st-u">+</span></span>
+      <span class="st-l">Events Hosted</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       ABOUT
+  ══════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="ab-l">
+      <div>
+        <div class="s-tag rev"><b>01</b> About PRODDEC</div>
+        <h2 class="big-q rev d1">
+          Where<br/>
+          <em>ideas</em><br/>
+          meet<br/>
+          reality.
+        </h2>
+        <p class="body-p rev d2">
+          PRODDEC — Product Design and Development Centre — is the common platform for Electronics
+          and Computer Science students at College of Engineering Chengannur. Formed in 1995 with
+          the vision of integrating technical ideas from both fields and developing products with a
+          true engineering outlook.
+        </p>
+        <p class="body-p rev d2">
+          Understanding industry needs, PRODDEC has contributed greatly to the all-round development
+          of students as competent engineers. The executive council is always in search of new avenues
+          to help students put theoretical knowledge into practical use — open to suggestions,
+          constructive criticism, and moral support.
+        </p>
+      </div>
+      <div class="rev d3" style="margin-top: 3rem;">
+        <a href="#forum" class="btn btn-p btn-lg">Join the Community →</a>
+      </div>
+    </div>
+
+    <div class="ab-r">
+      <div class="s-tag rev"><b>02</b> Professional Ethics</div>
+      <div class="ethics rev d1">
+        <div class="ethic">
+          <span class="e-num">01</span>
+          <p class="e-txt">Recognize and develop the technical talent available in the college to make students better engineers.</p>
+        </div>
+        <div class="ethic">
+          <span class="e-num">02</span>
+          <p class="e-txt">Encourage members to develop original ideas and provide the required guidance to transform them into real applications.</p>
+        </div>
+        <div class="ethic">
+          <span class="e-num">03</span>
+          <p class="e-txt">Provide all possible facilities for members to develop their skills and gain practical experience in every domain.</p>
+        </div>
+        <div class="ethic">
+          <span class="e-num">04</span>
+          <p class="e-txt">When encountering problems, look for root causes and eliminate them using practical thinking combined with a scientific approach.</p>
+        </div>
+        <div class="ethic">
+          <span class="e-num">05</span>
+          <p class="e-txt">Assist anyone who needs the organisation's or members' help in any technical or procedural problem they face.</p>
+        </div>
+        <div class="ethic">
+          <span class="e-num">06</span>
+          <p class="e-txt">Ensure the organisation and college are always held in highest esteem through maximum diffusion of creative and practical ideas for the well-being of the outside world.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FORUM
+  ══════════════════════════════ -->
+  <section class="forum-wrap" id="forum">
+    <div class="s-head">
+      <div>
+        <div class="s-tag rev"><b>03</b> Community Space</div>
+        <h2 class="s-title rev d1">FORUM<br/><span class="out">DISCUSS.</span></h2>
+      </div>
+      <a href="#" class="btn btn-p rev">+ New Thread</a>
+    </div>
+
+    <!-- Toolbar: search + filter tags -->
+    <div class="forum-tb">
+      <div class="s-input">
+        <svg class="s-ico" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input type="text" id="tSearch" placeholder="Search threads… (⌘K)" />
+      </div>
+      <div class="ftags">
+        <button class="ftag on"  data-f="all">All</button>
+        <button class="ftag"     data-f="announcement">Announce</button>
+        <button class="ftag"     data-f="project">Projects</button>
+        <button class="ftag hide-m" data-f="resource">Resources</button>
+        <button class="ftag hide-m" data-f="discussion">Discuss</button>
+        <button class="ftag hide-m" data-f="event">Events</button>
+      </div>
+    </div>
+
+    <div class="forum-body">
+
+      <!-- Thread list -->
+      <div class="f-main">
+        <div class="thread-list" id="tList">
+
+          <!-- Thread 1 — pinned announcement -->
+          <div class="t-row pin" data-cat="announcement" tabindex="0">
+            <div class="t-av av-g">SJ</div>
+            <div class="t-body">
+              <div class="t-tags">
+                <span class="ttag tt-g">Pinned</span>
+                <span class="ttag tt-o">Announcement</span>
+              </div>
+              <div class="t-title">Welcome to the new PRODDEC Community Platform!</div>
+              <div class="t-exc">We're migrating from Discord to this unified open forum. Everything you need to know about the new platform — how to post, explore threads, and connect with fellow members.</div>
+              <div class="t-foot">
+                <span><b>Sreejith J</b> · 2h ago</span>
+                <span class="t-stat">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/></svg>45
+                </span>
+                <span class="t-stat">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>12
+                </span>
+              </div>
+            </div>
+            <div class="t-r"><span class="t-time">2h ago</span></div>
+          </div>
+
+          <!-- Thread 2 — hot project -->
+          <div class="t-row" data-cat="project" tabindex="0">
+            <div class="t-av av-b">AJ</div>
+            <div class="t-body">
+              <div class="t-tags">
+                <span class="ttag tt-b">Project</span>
+                <span class="ttag tt-o">Hot 🔥</span>
+              </div>
+              <div class="t-title">Ideas for Smart Campus Initiative? IoT sensors for library & lab tracking</div>
+              <div class="t-exc">Planning to build IoT sensors for library and lab tracking. Looking for microcontroller suggestions, sensor choices, and feature ideas for phase one of the Smart Campus project.</div>
+              <div class="t-foot">
+                <span><b>Arjun J</b> · 5h ago</span>
+                <span class="t-stat">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>28
+                </span>
+              </div>
+            </div>
+            <div class="t-r"><span class="t-time">5h ago</span></div>
+          </div>
+
+          <!-- Thread 3 — resource -->
+          <div class="t-row" data-cat="resource" tabindex="0">
+            <div class="t-av av-o">PK</div>
+            <div class="t-body">
+              <div class="t-tags">
+                <span class="ttag tt-y">Resource</span>
+              </div>
+              <div class="t-title">Free cloud credits for students — GitHub Education Pack complete guide</div>
+              <div class="t-exc">Claim your $100 DigitalOcean credits and Azure benefits using your college email through the GitHub Student Developer Pack. Step-by-step guide with screenshots.</div>
+              <div class="t-foot">
+                <span><b>Priya K</b> · 1d ago</span>
+                <span class="t-stat">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/></svg>67
+                </span>
+                <span class="t-stat">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>8
+                </span>
+              </div>
+            </div>
+            <div class="t-r"><span class="t-time">1d ago</span></div>
+          </div>
+
+          <!-- Thread 4 — discussion -->
+          <div class="t-row" data-cat="discussion" tabindex="0">
+            <div class="t-av av-p">NK</div>
+            <div class="t-body">
+              <div class="t-tags">
+                <span class="ttag tt-p">Discussion</span>
+              </div>
+              <div class="t-title">Best resources to learn Rust in 2025 — coming from C++ background?</div>
+              <div class="t-exc">Starting my Rust journey this semester. What books, courses, or projects do you recommend for someone with solid C++ experience who wants to understand ownership and lifetimes properly?</div>
+              <div class="t-foot">
+                <span><b>Nikhil K</b> · 2d ago</span>
+                <span class="t-stat">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>19
+                </span>
+              </div>
+            </div>
+            <div class="t-r"><span class="t-time">2d ago</span></div>
+          </div>
+
+          <!-- Thread 5 — event -->
+          <div class="t-row" data-cat="event" tabindex="0">
+            <div class="t-av av-g">MN</div>
+            <div class="t-body">
+              <div class="t-tags">
+                <span class="ttag tt-g">Event</span>
+              </div>
+              <div class="t-title">KEC Smart City Hackathon — Team Formation Thread</div>
+              <div class="t-exc">Looking for teammates for the upcoming 24-hour hackathon at KEC. Seeking a frontend dev and a hardware person. Drop your skills in the comments and let's connect!</div>
+              <div class="t-foot">
+                <span><b>Mathew N</b> · 3d ago</span>
+                <span class="t-stat">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>34
+                </span>
+              </div>
+            </div>
+            <div class="t-r"><span class="t-time">3d ago</span></div>
+          </div>
+
+          <!-- Thread 6 — open source project -->
+          <div class="t-row" data-cat="project" tabindex="0">
+            <div class="t-av av-y">SR</div>
+            <div class="t-body">
+              <div class="t-tags">
+                <span class="ttag tt-b">Project</span>
+                <span class="ttag tt-g">Open Source</span>
+              </div>
+              <div class="t-title">PRODDEC Website Redesign — contributors needed! (React + Figma)</div>
+              <div class="t-exc">We're rebuilding the official PRODDEC website as an open-source project. Looking for React devs, UI designers, and contributors of all kinds. GitHub repo link inside.</div>
+              <div class="t-foot">
+                <span><b>Sneha R</b> · 4d ago</span>
+                <span class="t-stat">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/></svg>52
+                </span>
+                <span class="t-stat">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>16
+                </span>
+              </div>
+            </div>
+            <div class="t-r"><span class="t-time">4d ago</span></div>
+          </div>
+
+        </div><!-- /thread-list -->
+
+        <div class="load-more">
+          <button class="btn btn-o">Load more threads</button>
+        </div>
+      </div><!-- /f-main -->
+
+      <!-- Sidebar — upcoming events only -->
+      <aside class="f-sb">
+        <div class="sb-h">
+          <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="18" rx="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/>
+            <line x1="8"  y1="2" x2="8"  y2="6"/>
+            <line x1="3"  y1="10" x2="21" y2="10"/>
+          </svg>
+          Upcoming Events
+        </div>
+        <div class="cal-ev">
+          <div class="cal-d"><span class="cal-day">13</span><span class="cal-mon">Jan</span></div>
+          <div><div class="cal-name">DELULU.js Workshop</div><div class="cal-meta">Online · 7 PM</div></div>
+        </div>
+        <div class="cal-ev">
+          <div class="cal-d"><span class="cal-day">15</span><span class="cal-mon">Feb</span></div>
+          <div><div class="cal-name">KEC Smart Hackathon</div><div class="cal-meta">Campus · 9 AM</div></div>
+        </div>
+        <div class="cal-ev">
+          <div class="cal-d"><span class="cal-day">22</span><span class="cal-mon">Feb</span></div>
+          <div><div class="cal-name">DSA Bootcamp</div><div class="cal-meta">Online · 6 PM</div></div>
+        </div>
+        <div class="cal-ev">
+          <div class="cal-d"><span class="cal-day">08</span><span class="cal-mon">Mar</span></div>
+          <div><div class="cal-name">From Campus to FAANG</div><div class="cal-meta">Seminar Hall · 5 PM</div></div>
+        </div>
+        <a href="#events" class="btn btn-o" style="margin-top: 0.5rem; width: 100%; justify-content: center;">View All Events →</a>
+      </aside>
+
+    </div><!-- /forum-body -->
+  </section>
+
+  <!-- ══════════════════════════════
+       EVENTS
+  ══════════════════════════════ -->
+  <section class="ev-wrap" id="events">
+    <div class="s-head">
+      <div>
+        <div class="s-tag rev"><b>04</b> What's Next</div>
+        <h2 class="s-title rev d1">EVENTS<br/><span class="out">UPCOMING.</span></h2>
+      </div>
+      <a href="#" class="btn btn-o rev">View Calendar →</a>
+    </div>
+
+    <div class="ev-grid">
+
+      <div class="ev-card rev">
+        <div class="ev-top">
+          <div class="ev-date">13<span>JAN</span></div>
+          <span class="ev-type">Workshop</span>
+        </div>
+        <h3 class="ev-title">DELULU.js — Intro to JavaScript</h3>
+        <p class="ev-desc">Kickstart your web dev journey. Learn variables, DOM manipulation, events and build your first fully interactive project. No prior experience needed.</p>
+        <div class="ev-ft">
+          <div class="ev-meta"><strong>Jan 13–14, 2025</strong>7:00 PM · Online (Zoom)</div>
+          <a href="#" class="btn btn-p btn-sm">Register →</a>
+        </div>
+      </div>
+
+      <div class="ev-card rev d1">
+        <div class="ev-top">
+          <div class="ev-date">15<span>FEB</span></div>
+          <span class="ev-type">Hackathon</span>
+        </div>
+        <h3 class="ev-title">KEC Smart City Hackathon</h3>
+        <p class="ev-desc">24-hour hardware & software hackathon focused on urban sustainability challenges. Form a team of up to 4 and build something that matters for the community.</p>
+        <div class="ev-ft">
+          <div class="ev-meta"><strong>Feb 15, 2025</strong>9:00 AM · KEC Campus</div>
+          <a href="#" class="btn btn-o btn-sm">Details →</a>
+        </div>
+      </div>
+
+      <div class="ev-card rev d1">
+        <div class="ev-top">
+          <div class="ev-date">22<span>FEB</span></div>
+          <span class="ev-type">Bootcamp</span>
+        </div>
+        <h3 class="ev-title">DSA for Placements</h3>
+        <p class="ev-desc">Intensive 4-week program covering arrays, linked lists, trees, graphs, dynamic programming, and live mock interview sessions with CEC alumni at top tech companies.</p>
+        <div class="ev-ft">
+          <div class="ev-meta"><strong>Feb 22 – Mar 22</strong>6:00 PM · Online</div>
+          <a href="#" class="btn btn-o btn-sm">Syllabus →</a>
+        </div>
+      </div>
+
+      <div class="ev-card rev d2">
+        <div class="ev-top">
+          <div class="ev-date">08<span>MAR</span></div>
+          <span class="ev-type">Talk</span>
+        </div>
+        <h3 class="ev-title">From Campus to FAANG</h3>
+        <p class="ev-desc">Fireside chat with CEC alumni at Google, Microsoft and Flipkart on breaking into top-tier tech — interview prep, building projects, and the mindset shift needed to get there.</p>
+        <div class="ev-ft">
+          <div class="ev-meta"><strong>Mar 8, 2025</strong>5:00 PM · Seminar Hall</div>
+          <a href="#" class="btn btn-o btn-sm">RSVP →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       MEMBERS
+  ══════════════════════════════ -->
+  <section class="mem-wrap" id="members">
+    <div class="mem-intro">
+      <div class="mi-l">
+        <div class="s-tag rev"><b>05</b> The Team</div>
+        <h2 class="s-title rev d1">MEMBERS<br/><span class="out">PEOPLE.</span></h2>
+        <p class="body-p rev d2" style="margin-top: 1.5rem;">
+          Meet the executive committee and active contributors who keep PRODDEC running —
+          Electronics and Computer Science students working together to push the boundaries
+          of what's possible at CEC.
+        </p>
+      </div>
+      <div class="mi-r">
+        <div class="s-tag rev"><b>Search</b></div>
+        <div class="mem-search-wrap rev d1">
+          <svg class="mem-s-ico" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+          </svg>
+          <input type="text" id="mSearch" class="mem-input" placeholder="Search by name or department…" />
+        </div>
+      </div>
+    </div>
+
+    <div class="mem-grid" id="mGrid">
+      <div class="m-card rev"    data-n="arjun joseph comp science">
+        <div class="m-av av-o">AJ</div>
+        <div class="m-name">Arjun Joseph</div>
+        <div class="m-role">Core Lead</div>
+        <div class="m-dept">Comp. Science '25</div>
+      </div>
+      <div class="m-card rev d1" data-n="sneha rajeev electronics">
+        <div class="m-av av-b">SR</div>
+        <div class="m-name">Sneha Rajeev</div>
+        <div class="m-role">Tech Lead</div>
+        <div class="m-dept">Electronics '25</div>
+      </div>
+      <div class="m-card rev d1" data-n="mathew n electronics">
+        <div class="m-av av-g">MN</div>
+        <div class="m-name">Mathew N.</div>
+        <div class="m-role">Hardware Dev</div>
+        <div class="m-dept">Electronics '26</div>
+      </div>
+      <div class="m-card rev d2" data-n="priya k comp science">
+        <div class="m-av av-p">PK</div>
+        <div class="m-name">Priya K.</div>
+        <div class="m-role">UI/UX Designer</div>
+        <div class="m-dept">Comp. Science '26</div>
+      </div>
+      <div class="m-card rev d2" data-n="nikhil kumar it">
+        <div class="m-av av-y">NK</div>
+        <div class="m-name">Nikhil Kumar</div>
+        <div class="m-role">DevOps</div>
+        <div class="m-dept">IT '26</div>
+      </div>
+      <div class="m-card rev d3" data-n="riya menon comp science">
+        <div class="m-av av-pk">RM</div>
+        <div class="m-name">Riya Menon</div>
+        <div class="m-role">ML Lead</div>
+        <div class="m-dept">Comp. Science '26</div>
+      </div>
+      <div class="m-card rev d3" data-n="sreejith j electronics">
+        <div class="m-av av-g">SJ</div>
+        <div class="m-name">Sreejith J</div>
+        <div class="m-role">Community Lead</div>
+        <div class="m-dept">Electronics '25</div>
+      </div>
+      <div class="m-card m-join rev" data-n="join">
+        <div class="m-av m-av-join">+</div>
+        <div class="m-name m-name-muted">You?</div>
+        <div class="m-dept m-dept-sp">Recruiting now</div>
+        <a href="#forum" class="btn btn-o btn-sm">Apply →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FOOTER
+  ══════════════════════════════ -->
+  <footer>
+    <div class="ft-l">
+      <div class="ft-logo">
+        <span class="out">PROD</span>
+        <span class="or">DEC.</span>
+      </div>
+      <p class="ft-desc">Building the next generation of engineers, makers, and innovators at College of Engineering Chengannur since 1995.</p>
+      <a href="mailto:proddec@cec.ac.in" class="btn btn-p">Get in Touch →</a>
+    </div>
+
+    <div class="ft-r">
+      <div>
+        <div class="ft-ch">Platform</div>
+        <ul class="ft-ul">
+          <li><a href="#forum">Community Forum</a></li>
+          <li><a href="#events">Upcoming Events</a></li>
+          <li><a href="#">Project Showcase</a></li>
+          <li><a href="#members">Member Directory</a></li>
+          <li><a href="#about">About PRODDEC</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-ch">Resources</div>
+        <ul class="ft-ul">
+          <li><a href="#">Learning Paths</a></li>
+          <li><a href="#">Component Library</a></li>
+          <li><a href="#">Previous Talks</a></li>
+          <li><a href="#">Study Materials</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-ch">Connect</div>
+        <ul class="ft-ul">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">Email Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-ch">College</div>
+        <ul class="ft-ul">
+          <li><a href="#">CEC Website</a></li>
+          <li><a href="#">ECE Dept.</a></li>
+          <li><a href="#">CSE Dept.</a></li>
+          <li><a href="#">Alumni Network</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ft-bot">
+      <p>© 2025 PRODDEC CEC · All rights reserved · Est. 1995</p>
+      <p>Made with <span class="ft-heart">♥</span> by the Tech Team</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
