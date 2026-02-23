@@ -1,6 +1,6 @@
 # PRODDEC — Frontend Design
 
-A clean, editorial frontend for **PRODDEC** (College of Engineering Chengannur's technical club), built with **Vanilla HTML/CSS/JS** — inspired by the refined, minimal aesthetic of tobikodata.com.
+A clean, editorial frontend for **PRODDEC** (Product Design & Development Centre, CEC), built with **Vanilla HTML, CSS, and JavaScript** — inspired by the refined, minimal aesthetic of tobikodata.com.
 
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen) ![HTML](https://img.shields.io/badge/HTML5-orange) ![CSS](https://img.shields.io/badge/CSS3-blue) ![JS](https://img.shields.io/badge/Vanilla_JS-yellow)
 
@@ -31,7 +31,7 @@ A clean, editorial frontend for **PRODDEC** (College of Engineering Chengannur's
 ## 📁 Files
 
 ```
-proddec-frontend/
+.
 ├── index.html    # Semantic HTML structure
 ├── style.css     # All styling (CSS variables, animations, responsive)
 ├── main.js       # Interactivity (search, filters, counter, scroll spy)
@@ -60,12 +60,25 @@ proddec-frontend/
 ## 🚀 Run Locally
 
 ```bash
-git clone https://github.com/yourusername/proddec-frontend.git
+git clone https://github.com/AbhijithJ1/demo_proddec_site.git
+cd demo_proddec_site
 open index.html  # or: npx serve .
 ```
 
 No build step. No dependencies. Just open in a browser.
 
+---
+
+## 🌐 Live Demo (GitHub Pages)
+
+You can deploy this site using GitHub Pages:
+
+1. Go to your repository settings on GitHub.
+2. Find the "Pages" section.
+3. Set the source branch to `main` and the folder to `/root` (or `/docs` if you move files).
+4. Save and visit the provided URL (e.g., `https://abhijithj1.github.io/demo_proddec_site/`).
+
+---
 ---
 
 ## 🔗 Backend Integration Points
