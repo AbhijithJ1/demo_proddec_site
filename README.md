@@ -132,4 +132,4 @@ Custom cursor is desktop-only and automatically disabled on touch devices (`≤6
 
 ---
 
-*Made with ♥ by the Abhijith J*
+*Made with ♥ by Abhijith J*
