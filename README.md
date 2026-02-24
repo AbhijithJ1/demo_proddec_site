@@ -1,95 +1,135 @@
-# PRODDEC — Frontend Design
+# PRODDEC — Product Design & Development Centre
 
-A clean, editorial frontend for **PRODDEC** (Product Design & Development Centre, CEC), built with **Vanilla HTML, CSS, and JavaScript** — inspired by the refined, minimal aesthetic of tobikodata.com.
-
-![Status](https://img.shields.io/badge/Status-Complete-brightgreen) ![HTML](https://img.shields.io/badge/HTML5-orange) ![CSS](https://img.shields.io/badge/CSS3-blue) ![JS](https://img.shields.io/badge/Vanilla_JS-yellow)
-
----
-
-## ✅ Requirements Met
-
-| Requirement | Status |
-|---|---|
-| Forum page with posts/threads | ✅ Fully implemented |
-| Responsive design | ✅ Mobile, tablet, desktop |
-| Navbar | ✅ Fixed + mobile hamburger |
-| Interactive elements (search, filters) | ✅ Live search, pill filters, sort |
-| Clean, functional UI | ✅ Editorial dark theme |
+> Official community platform for the Electronics and Computer Science students of **College of Engineering Chengannur (CEC)**.  
+> Established **1995** · 250+ Members · 15 Live Projects · 40+ Events
 
 ---
 
-## 🎨 Design
+## Overview
 
-**Inspired by tobikodata.com** — pill-shaped category tags, generous whitespace, clean typography with outline display text, minimal borders, and a refined dark editorial aesthetic. The signature element is the interactive pill-tag row in the hero section.
-
-- **Colors**: Near-black `#0c0c0c` background with warm white text and `#ff5c1a` orange accent
-- **Typography**: `Geist` (display/body) + `Geist Mono` (labels/code)
-- **Animations**: Staggered pill entrance, counter animation on stats, scroll-triggered fade-ups
+PRODDEC (Product Design and Development Centre) is a common platform for Electronics and Computer Science students at CEC. Formed in 1995 with the vision of integrating technical ideas from both fields and developing products of an engineering outlook. This repository contains the frontend for the PRODDEC community web platform.
 
 ---
 
-## 📁 Files
+## Project Structure
 
 ```
-.
-├── index.html    # Semantic HTML structure
-├── style.css     # All styling (CSS variables, animations, responsive)
-├── main.js       # Interactivity (search, filters, counter, scroll spy)
-└── README.md
+proddec/
+├── index.html      # Markup — all sections and page structure
+├── style.css       # Styles — layout, animations, responsive design
+├── main.js         # JavaScript — all interactivity and behaviour
+└── README.md       # This file
 ```
 
 ---
 
-## ⚡ Interactive Features
+## Getting Started
 
-| Feature | Implementation |
-|---|---|
-| **Thread search** | `oninput` filters by title + excerpt content |
-| **Category filter pills** | `data-filter` attributes toggle thread visibility |
-| **Sort pills** | Toggle active state (extensible for backend) |
-| **Member search** | Filters member cards by name |
-| **⌘K shortcut** | Focuses the search input |
-| **Escape key** | Clears search and restores threads |
-| **Counter animation** | Stats count up with easeOut curve on scroll |
-| **Mobile hamburger** | Click-outside-to-close, body scroll lock |
-| **Scroll spy** | Active nav link updates as sections enter viewport |
-| **Fade-up animations** | `IntersectionObserver` triggers staggered reveal |
+No build tools or dependencies required. Just open in a browser.
 
----
-
-## 🚀 Run Locally
-
+### Option 1 — Direct open
 ```bash
-git clone https://github.com/AbhijithJ1/demo_proddec_site.git
-cd demo_proddec_site
-open index.html  # or: npx serve .
+# Simply open index.html in any modern browser
+open index.html
 ```
 
-No build step. No dependencies. Just open in a browser.
+### Option 2 — Local dev server (recommended)
+```bash
+# Using Node.js
+npx serve .
+
+# Using Python
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000` (or whichever port is shown).
 
 ---
 
-## 🌐 Live Demo (GitHub Pages)
+## Features
 
-You can deploy this site using GitHub Pages:
-
-1. Go to your repository settings on GitHub.
-2. Find the "Pages" section.
-3. Set the source branch to `main` and the folder to `/root` (or `/docs` if you move files).
-4. Save and visit the provided URL (e.g., `https://abhijithj1.github.io/demo_proddec_site/`).
+| Feature | Description |
+|---|---|
+| **Hero Section** | Full-viewport landing with animated word swap (Design → Innovate → Engineer → Create) |
+| **Marquee Strip** | Infinite scrolling ticker in PRODDEC orange |
+| **Stats Counter** | Animated counters for years, members, projects, and events — triggered on scroll |
+| **About Section** | Organisation history alongside the 6 Professional Ethics |
+| **Forum** | Thread list with live search, category filter tabs, and upcoming events sidebar |
+| **Events** | 4-up card grid with date, type, description and CTA |
+| **Members** | Auto-fill grid with live name/department search |
+| **Custom Cursor** | Dot + lagging ring cursor on desktop |
+| **Scroll Reveal** | Staggered fade-up animations as sections enter the viewport |
+| **Scroll Spy** | Active nav link updates as you scroll between sections |
+| **Mobile Menu** | Full-screen hamburger menu with large navigation links |
+| **Keyboard Shortcuts** | `⌘K` / `Ctrl+K` focuses forum search · `Escape` clears search and closes menu |
+| **Smooth Scroll** | All anchor links scroll smoothly with navbar offset |
 
 ---
 
-## 🔗 Backend Integration Points
+## Design
 
-- `GET /api/threads?category=&sort=&search=`
-- `POST /api/threads`
-- `POST /api/events/:id/register`
-- `GET /api/members?search=`
-- `/api/auth/login` + `/api/auth/register`
+Inspired by the editorial brutalism of [super-idee.fr](https://www.super-idee.fr/).
+
+### Colour Palette
+
+| Token | Hex | Usage |
+|---|---|---|
+| `--black` | `#0a0a0a` | Background |
+| `--white` | `#f5f3ef` | Primary text |
+| `--orange` | `#ff4d00` | Accent, CTAs, highlights |
+| `--orange2` | `#ff7533` | Hover states |
+| `--muted` | `#6b6660` | Secondary text, labels |
+
+### Typography
+
+| Font | Source | Usage |
+|---|---|---|
+| **Bebas Neue** | Google Fonts | Display headings, hero, section titles |
+| **Bricolage Grotesque** | Google Fonts | Body text, buttons, UI labels |
+| **JetBrains Mono** | Google Fonts | Tags, metadata, code-like labels |
 
 ---
 
-*Submitted for PRODDEC ExeCom Selection — R&D Software Lead*  
-*College of Engineering Chengannur*
+## Sections
 
+| # | Section | ID |
+|---|---|---|
+| 1 | Hero | `#home` |
+| 2 | Stats Bar | — |
+| 3 | About & Ethics | `#about` |
+| 4 | Community Forum | `#forum` |
+| 5 | Upcoming Events | `#events` |
+| 6 | Members | `#members` |
+| 7 | Footer | — |
+
+---
+
+## About PRODDEC
+
+**PRODDEC – Professional Ethics:**
+
+1. Recognize and develop the technical talent available in the college to make students better engineers.
+2. Encourage members to develop original ideas and provide guidance to transform them into real applications.
+3. Provide all possible facilities for members to develop their skills and gain practical experience.
+4. When encountering problems, look for root causes and eliminate them using practical thinking combined with a scientific approach.
+5. Assist anyone who needs the organisation's or members' help in any technical or procedural matter.
+6. Ensure the name of the organisation and college is always held in highest esteem through maximum diffusion of creative and practical ideas for the well-being of the outside world.
+
+---
+
+## Browser Support
+
+Works in all modern browsers — Chrome, Firefox, Safari, Edge.  
+Custom cursor is desktop-only and automatically disabled on touch devices (`≤640px`).
+
+---
+
+## Contact
+
+- **Email:** proddec@cec.ac.in  
+- **College:** College of Engineering Chengannur, Kerala  
+- **Established:** 1995
+
+---
+
+*Made with ♥ by the Abhijith J*
