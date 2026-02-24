@@ -68,8 +68,6 @@ Then visit `http://localhost:8000` (or whichever port is shown).
 
 ## Design
 
-Inspired by the editorial brutalism of [super-idee.fr](https://www.super-idee.fr/).
-
 ### Colour Palette
 
 | Token | Hex | Usage |
